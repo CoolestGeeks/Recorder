@@ -1,0 +1,10 @@
+{
+  "name": "Persian Audio Transcriber",
+  "description": "An application that transcribes Persian audio files (OGG format) into text using the Gemini API.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "display-capture"
+  ],
+  "prompt": ""
+}
